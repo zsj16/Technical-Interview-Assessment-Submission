@@ -1,0 +1,2 @@
+session_id,tool,model,started_at,ended_at,export_file,purpose,related_commits
+01a21873-3dd1-7c43-bfec-8e17b5b3f1f4,Codex Desktop,gpt-6-astra,2026-11-26T15:22:15.405Z,2026-11-27T13:43:22.909Z,ai/sessions/current-session.jsonl,AI-assisted implementation and verification; ended_at is export cutoff,5a7f18f 0c0a9ca

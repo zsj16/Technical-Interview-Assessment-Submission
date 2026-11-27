@@ -1,0 +1,15 @@
+Observed run: verify.py, isolated temporary SQLite databases, Windows / Python 3.12.
+test_A1_tenant_isolation ... ok
+test_A2_concurrent_and_restart_retry ... ok
+test_A3_key_payload_conflict ... ok
+test_A4_outcomes_and_failure_atomicity ... ok
+test_A5_timezone_and_calendar_date_sort ... ok
+test_A6_100k_http_stream_order_and_responsiveness ... ok
+  100000 rows; exports 3.273s / 2.617s
+  concurrent list 2.368s; CSV 5900055 bytes
+test_A7_revoke_once ... ok
+Ran 7 tests in 8.283s — OK
+
+node --check static/app.js: exit 0.
+Browser UI test: NOT COMPLETED. createBrowserTab and getState timed out.
+This file summarizes actual command output; chronological tool records are in ai/sessions/.
