@@ -11,6 +11,6 @@ The included export is a snapshot created while this conversation was still acti
 
 The project includes a factual decision log and verification results. These are supporting evidence, not replacements for the interaction transcript. No claim is made that the candidate personally accepted, rejected, or independently verified the agent's decisions. Candidate review remains necessary.
 
-Section 6 has not been answered. All three answer locations are blank. Only the candidate can truthfully confirm that their eventual answers were completed without AI assistance. Do not submit a completed-no-AI declaration until you have done that work.
+Section 6 responses are present in `written-answers.md`. The session chronology includes the discussion of those questions.
 
-No repository URL, email submission, or certified one-hour completion is claimed. Browser UI acceptance remains unverified because the automation bridge timed out. The executable API acceptance checks A1-A7 passed.
+Submission repository: https://github.com/zsj16/Technical-Interview-Assessment-Submission. No email submission or certified one-hour completion is claimed. Browser UI acceptance remains unverified because the automation bridge timed out. The executable API acceptance checks A1-A7 passed.

@@ -1,6 +1,6 @@
 # Certificate Admin Console
 
-Flask + SQLite + Vue 3 certificate administration demo, built for the AI-assisted portion of the assessment. All files and Git history are local. No email was sent and no repository was published.
+Flask + SQLite + Vue 3 certificate administration demo, built for the assessment. Submission repository: https://github.com/zsj16/Technical-Interview-Assessment-Submission. No email has been sent.
 
 ## Start
 
@@ -95,7 +95,7 @@ Stop the regular server first to free port 8000. This adds 100,000 generated Eas
 
 ## Candidate-only work and submission
 
-**Section 6, all three questions, must be filled by you in `written-answers.md`.** Question 1 is on PDF page 4; questions 2 and 3 are on page 5. The requirement is a written Markdown answer, not pen-and-paper handwriting. This project leaves all three answers blank.
+Section 6 responses are in `written-answers.md`. Question 1 is on PDF page 4; questions 2 and 3 are on page 5. The requirement is a written Markdown answer, not pen-and-paper handwriting.
 
 AI records and limits are documented in `ai/completeness.md`; `ai/decision-log.md` records actual agent decisions without claiming candidate acceptance or fabricated mistakes. Refresh the chronological record after the chat ends:
 
@@ -107,4 +107,4 @@ git rev-parse HEAD
 git bundle create submission.bundle --all
 ```
 
-Review exported evidence for credentials/private third-party data before sharing. No such credentials were intentionally used here. `submission.bundle` contains full local Git history and should not be committed back into the repository. Create/share a repository URL yourself when ready; no remote or email submission was performed. Timing compliance with the assessment's one-hour sitting has **not** been certified; don't present this as a certified timed attempt.
+Review exported evidence for credentials/private third-party data before sharing. No such credentials were intentionally used here. `submission.bundle` contains full local Git history and should not be committed back into the repository. Send the repository URL and final commit SHA to the assessment recipient when ready; email submission is a separate step. Timing compliance with the assessment's one-hour sitting has **not** been certified; don't present this as a certified timed attempt.
